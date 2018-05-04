@@ -39,7 +39,7 @@ For any widget you want a tooltip, define a `tooltip` object under the widget da
 
 If you're trying to add a tooltip to a widget that already has data, you may need to adjust your code.
 
-```json
+```json5
 {
   "type": "button",
   // ...
